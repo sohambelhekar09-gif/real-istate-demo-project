@@ -1,0 +1,13 @@
+* text=auto
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.png binary
+*.ico binary
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.cpp text eol=lf
+*.h text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.mjs text eol=lf
